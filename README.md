@@ -1,9 +1,8 @@
 ## Hi, I'm Ammar Al Shater 
 
-## Software Engineering Student @ 42 Nice · C, Linux & Systems Programming · MBA
-
-##  Open to Software Engineering Internships (Stage) & Alternance anywhere in France — open to relocation (on-site, hybrid, or remote).
-##  Reach me at ammaralshater@gmail.com or on LinkedIn.
+Software Engineering Student @ 42 Nice · C, Linux & Systems Programming · MBA
+Open to Software Engineering Internships (Stage) & Alternance anywhere in France — open to relocation (on-site, hybrid, or remote).
+Reach me at ammaralshater@gmail.com or on LinkedIn.
 
 ## Technical toolbox
 
