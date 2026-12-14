@@ -1,9 +1,9 @@
-# Hi, I'm Ammar Al Shater 👋
+# Hi, I'm Ammar Al Shater 
 
 **Software Engineering Student @ 42 Nice · C, Linux & Systems Programming · MBA**
 
-> 🎯 **Open to Software Engineering Internships (*Stage*) & *Alternance* anywhere in France** — open to relocation (on-site, hybrid, or remote).  
-> 📫 Reach me at [ammaralshater@gmail.com](mailto:ammaralshater@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/ammar-al-shater/).
+>  **Open to Software Engineering Internships (*Stage*) & *Alternance* anywhere in France** — open to relocation (on-site, hybrid, or remote).  
+>  Reach me at [ammaralshater@gmail.com](mailto:ammaralshater@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/ammar-al-shater/).
 
 ---
 
@@ -44,9 +44,9 @@ Before pivoting into software engineering, I spent **8+ years in international o
 
 ### Beyond Code
 
-- 🎓 **MBA** in International Business Management & Innovation (BEBS Barcelona)
-- 🌍 **8+ years** in international operations, client service & team supervision
-- 🗣️ **Languages:** Arabic (Native) · English (Full Professional) · Spanish (Full Professional) · French (Professional Working)
+-  **MBA** in International Business Management & Innovation (BEBS Barcelona)
+-  **8+ years** in international operations, client service & team supervision
+-  **Languages:** Arabic (Native) · English (Full Professional) · Spanish (Full Professional) · French (Professional Working)
 
 ---
 
