@@ -1,10 +1,9 @@
-# Hi, I'm Ammar 👋
+Hi, I'm Ammar Al Shater 👋
 
-**Software Engineering Student @ 42 Nice | Systems Programming | Problem Solving**
+Software Engineering Student @ 42 Nice · C, Linux & Systems Programming · MBA
 
-I'm a software engineering student based in the French Riviera, transitioning from international business and operations into technology.
-
-I'm passionate about understanding how software works under the hood, building efficient solutions, and developing strong computer science fundamentals.
+🎯 Open to Software Engineering Internships (Stage) & Alternance anywhere in France — open to relocation (on-site, hybrid, or remote).
+📫 Reach me at ammaralshater@gmail.com or on LinkedIn.
 
 ## Technical toolbox
 
