@@ -28,7 +28,7 @@ Before pivoting into software engineering, I spent **8+ years in international o
 | [**Libft**](https://github.com/Ammaralshater/libft) | Custom C standard library (43 functions, memory, linked lists) | ✅ Completed |
 | [**ft_printf**](https://github.com/Ammaralshater/ft_printf) | Variadic functions, format parsing & low-level I/O | ✅ Completed |
 | [**get_next_line**](https://github.com/Ammaralshater/get_next_line) | Buffered file descriptor I/O, static variables & memory safety | ✅ Completed |
-| [**push_swap**](https://github.com/Ammaralshater/push_swap) | Adaptive sorting algorithms (Selection, Chunk, Radix, LIS) | ✅ Completed (100%) |
+| [**push_swap**](https://github.com/Ammaralshater/push_swap) | Adaptive sorting algorithms (Selection, Chunk, Radix, LIS) | ✅ Completed |
 | **Born2beroot** | Virtualization & Linux server administration (Debian, LVM, SSH, UFW, sudo, cron) | 🛠️ Built — Awaiting Evaluation |
 | **Python 00** | Python fundamentals, types, control flow & clean scripting | 🛠️ Built — Awaiting Evaluation |
 | **Python 01** | Object-oriented programming, classes & structured Python design | 🔜 Up Next |
