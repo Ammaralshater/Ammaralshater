@@ -30,7 +30,7 @@ Before pivoting into software engineering, I spent **8+ years in international o
 | [**get_next_line**](https://github.com/Ammaralshater/get_next_line) | Buffered file descriptor I/O, static variables & memory safety | ✅ Completed |
 | [**push_swap**](https://github.com/Ammaralshater/push_swap) | Adaptive sorting algorithms (Selection, Chunk, Radix, LIS) | ✅ Completed |
 | Born2beroot | Hardened Debian 13 VM + all 3 bonuses (7-LV LUKS/LVM, SSH/UFW/AppArmor, Lighttpd/MariaDB/WordPress, Fail2ban) | 🛠️ Built — Awaiting Evaluation |
-| **Python 00** | Python fundamentals, types, control flow & clean scripting | 🛠️ Built — Awaiting Evaluation |
+| [**Python 00**](https://github.com/Ammaralshater/python-00) | Python fundamentals, types, control flow & clean scripting | 🛠️ Built — Awaiting Evaluation |
 | **Python 01** | Object-oriented programming, classes & structured Python design | 🔜 Up Next |
 
 ---
